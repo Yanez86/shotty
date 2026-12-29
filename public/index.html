@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Shotty</title>
+<meta name="description" content="Guida il tuo plotone e ferma l'orda di zombie. Gioco per telefono, anche offline.">
+<meta name="theme-color" content="#1b1626">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Shotty">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-screen="menu">
+<canvas id="scene" aria-label="Strada in prospettiva con il tuo plotone"></canvas>
+
+<div id="hud" hidden>
+  <p><span>Distanza</span><strong id="meters">0 m</strong></p>
+  <button id="pause-button" class="square" type="button" aria-label="Pausa"><i></i><i></i></button>
+</div>
+
+<main id="menu" class="panel">
+  <h1>Shotty</h1>
+  <p>Trascina il dito per muovere il plotone. Lo sparo è automatico.</p>
+  <button id="play" class="primary" type="button">Gioca</button>
+  <fieldset>
+    <legend>Plotone di prova</legend>
+    <label><input type="radio" name="squad" value="1" checked><span>1</span></label>
+    <label><input type="radio" name="squad" value="8"><span>8</span></label>
+    <label><input type="radio" name="squad" value="30"><span>30</span></label>
+  </fieldset>
+  <button id="update" type="button" hidden>Nuova versione: aggiorna</button>
+  <button id="install" type="button" hidden>Installa sul telefono</button>
+  <p id="ios-hint" hidden>Per installarlo: Condividi, poi "Aggiungi alla schermata Home".</p>
+  <small data-version></small>
+</main>
+
+<section id="pause" class="panel" hidden>
+  <h2>Pausa</h2>
+  <button id="resume" class="primary" type="button">Riprendi</button>
+  <button id="quit" type="button">Torna al menu</button>
+  <small data-version></small>
+</section>
+
+<section id="rotate" class="cover"><h2>Gira il telefono</h2><p>Shotty si gioca in verticale.</p></section>
+<section id="desktop" class="cover"><h2>Shotty si gioca sul telefono</h2><p>Apri questo stesso indirizzo dal browser del telefono e installalo sulla schermata Home.</p></section>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

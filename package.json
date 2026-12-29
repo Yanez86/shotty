@@ -1,0 +1,17 @@
+{
+  "name": "shotty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sparatutto pixel art in prospettiva, PWA per telefono",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.json && node scripts/build.mjs",
+    "test": "node --test",
+    "serve": "node scripts/serve.mjs",
+    "icons": "node scripts/icons.mjs"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}
